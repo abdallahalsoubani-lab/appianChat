@@ -1,0 +1,23 @@
+# FastAPI and server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# HTTP client
+httpx==0.26.0
+
+# OpenAI
+openai==1.10.0
+
+# Google Cloud Document AI
+google-cloud-documentai==2.24.0
+
+# Vector database
+chromadb==0.4.22
+
+# Retry logic
+tenacity==8.2.3
+
+# Python utilities
+python-dotenv==1.0.0
